@@ -23,6 +23,18 @@
 9. [Actividad 3: Modos de direccionamiento de memoria en lenguaje ensamblador](#actividad-3-modos-de-direccionamiento-de-memoria-en-lenguaje-ensamblador)
 10. [Actividad 4: Clasificación y aplicación de los modos de direccionamiento](#actividad-4-clasificación-y-aplicación-de-los-modos-de-direccionamiento)
 11. [Actividad 5: Cuestionario y problemas de lenguaje ensamblador](#actividad-5-cuestionario-y-problemas-de-lenguaje-ensamblador)
+12. [Unidad 3. Componentes y mantenimiento de equipos de cómputo](#unidad-3-componentes-y-mantenimiento-de-equipos-de-cómputo)
+13. [Actividad 1. Coevaluación de ensamble](#actividad-1-coevaluación-de-ensamble)
+14. [Actividad 2. Práctica de mantenimiento de una laptop](#actividad-2-práctica-de-mantenimiento-de-una-laptop)
+15. [Actividad 3. Guía de mantenimiento](#actividad-3-guía-de-mantenimiento)
+16.  [Actividad 4. Presentación sobre el chipset](#actividad-4-presentación-sobre-el-chipset)
+17.  [Conclusión de la unidad 3](#conclusión-de-la-unidad-3)
+18. [Unidad 4. Procesamiento paralelo](#unidad-4-procesamiento-paralelo)
+19. [Actividad 1. Exposición sobre la ley de Amdahl](#actividad-1-exposición-sobre-la-ley-de-amdahl)
+20. [Actividad 2. Ejercicios de la ley de Amdahl](#actividad-2-ejercicios-de-la-ley-de-amdahl)
+21. [Actividad 3. Mapa conceptual de procesamiento paralelo](#actividad-3-mapa-conceptual-de-procesamiento-paralelo)
+22. [Conclusión de la unidad 4](#conclusión-de-la-unidad-4)
+23. [Reflexión final](#reflexión-final)
 
 
 ---
@@ -1357,5 +1369,599 @@ También me pareció útil que las preguntas estuvieran escritas en inglés, ya 
 En conclusión, la Actividad 5 me permitió integrar mis conocimientos sobre los registros del microprocesador, la instrucción `MOV`, los datos inmediatos, las directivas del ensamblador y el direccionamiento de memoria. A través de las preguntas teóricas y los ejercicios prácticos aprendí a reconocer instrucciones válidas, distinguir tamaños de operandos y calcular direcciones físicas utilizando segmentos, registros, índices y desplazamientos.
 
 Además, reforcé mi capacidad para interpretar enunciados técnicos, organizar procedimientos y analizar posibles errores. Esta actividad representó una oportunidad para consolidar los conocimientos de la Unidad 2 y prepararme para el desarrollo de programas en lenguaje ensamblador y temas posteriores de arquitectura de computadoras.
+
+# Unidad 3. Componentes y mantenimiento de equipos de cómputo
+
+## Introducción de la unidad
+
+Durante esta unidad se realizaron actividades relacionadas con los componentes de los equipos de cómputo, su funcionamiento y la importancia de darles mantenimiento para conservarlos en buenas condiciones.
+
+A través de las actividades se trabajaron temas como el ensamble de componentes, la revisión y limpieza de una laptop, los procedimientos que se deben seguir para realizar un mantenimiento adecuado y el funcionamiento del chipset dentro de una computadora.
+
+Estas actividades permitieron relacionar los conocimientos teóricos con situaciones prácticas, además de comprender que cada componente cumple una función importante para el funcionamiento general del equipo.
+
+---
+
+# Actividad 1. Coevaluación de ensamble
+
+## Descripción de la actividad
+
+En esta actividad se realizó una coevaluación relacionada con el ensamble de un equipo de cómputo. El propósito fue revisar el trabajo realizado por otro equipo y valorar diferentes aspectos de acuerdo con los criterios establecidos en el formato de evaluación.
+
+La evaluación consideró aspectos como la información del equipo, la justificación de los componentes, la marca y el modelo, los precios en moneda nacional, las características e imágenes de los componentes, la compatibilidad entre ellos, la cotización y la ortografía.
+
+
+## Evidencia
+
+![Formato de coevaluación del ensamble 1](coevaluacion.jpg)
+
+## Aprendizajes obtenidos
+
+### Aprendizaje conceptual
+
+Comprendí que al realizar un ensamble de computadora no solamente se deben elegir componentes por separado, sino que es necesario considerar las características y la compatibilidad que existe entre ellos.
+
+También reforcé la importancia de conocer las especificaciones de cada componente, ya que elementos como el procesador, la tarjeta madre, la memoria RAM y el almacenamiento deben ser compatibles para que el equipo funcione correctamente.
+
+### Aprendizaje procedimental
+
+Aprendí a utilizar un formato de coevaluación para revisar un trabajo tomando en cuenta diferentes criterios.
+
+También practiqué la revisión de información técnica, características de los componentes, precios y compatibilidad, procurando evaluar cada aspecto de manera ordenada.
+
+### Aprendizaje actitudinal
+
+Esta actividad me permitió desarrollar una actitud más crítica y responsable al momento de evaluar el trabajo de otras personas.
+
+Comprendí que una coevaluación debe realizarse con respeto y honestidad, considerando tanto los aspectos que se cumplieron como aquellos que todavía pueden mejorarse.
+
+## Análisis de errores y áreas de oportunidad
+
+Durante la evaluación se identificó que algunos aspectos podían mejorarse, principalmente la calidad de las imágenes utilizadas para presentar los componentes.
+
+También es importante cuidar que toda la información esté organizada y que las características de cada componente se puedan identificar fácilmente.
+
+Esta actividad me hizo ver que no basta con reunir la información solicitada, sino que también es necesario presentarla de manera clara y ordenada.
+
+## Propuesta de mejora
+
+Para mejorar un trabajo de ensamble, considero importante:
+
+- Utilizar imágenes claras y de buena calidad.
+- Verificar que las características de cada componente estén completas.
+- Comprobar la compatibilidad entre todos los elementos.
+- Revisar los precios y la cotización final.
+- Cuidar la ortografía y la presentación del documento.
+
+## Reflexión personal
+
+Esta actividad me ayudó a comprender la importancia de revisar los trabajos técnicos con atención. Al evaluar el ensamble de otro equipo pude identificar los aspectos que se deben considerar al seleccionar los componentes de una computadora.
+
+También comprendí que la presentación de la información es importante, porque permite que otras personas entiendan mejor las características del equipo y las razones por las que se eligieron determinados componentes.
+
+## Conclusión de la actividad
+
+La coevaluación permitió reforzar los conocimientos relacionados con la selección y compatibilidad de los componentes de una computadora. Además, me ayudó a reconocer la importancia de evaluar un trabajo utilizando criterios específicos y de identificar aspectos que pueden mejorarse para lograr un ensamble mejor documentado y organizado.
+
+---
+
+# Actividad 2. Práctica de mantenimiento de una laptop
+
+## Descripción de la actividad
+
+En esta actividad se realizó una práctica de mantenimiento preventivo a una laptop de marca **MACHENIKE**, modelo **N16A**, con sistema operativo Windows 11 Pro.
+
+El objetivo fue revisar las condiciones físicas y funcionales del equipo, realizar una limpieza externa e interna y comprobar que sus componentes se encontraran en buenas condiciones.
+
+La práctica se llevó a cabo en equipo, con la participación de Grecia Alexandra Puch Castillo, Esdras Cervantes Novelo y Leonardo Tamayo Flores.
+
+Durante el procedimiento se realizaron diferentes actividades, desde la inspección inicial hasta el armado final del equipo.
+
+
+## Evidencias
+
+### Evidencia de la bitácora de mantenimiento
+
+![Bitácora de mantenimiento página 1](praclab1.jpg)
+
+![Bitácora de mantenimiento página 2](praclab2.jpg)
+
+
+### Evidencia de la rúbrica
+
+![Rúbrica de mantenimiento página 1](praclab3.jpg)
+
+![Rúbrica de mantenimiento página 2](praclab4.jpg)
+
+
+## Resultado de la práctica
+
+Al finalizar el mantenimiento se logró realizar la limpieza externa e interna de la laptop y revisar sus principales componentes.
+
+Se retiró el polvo acumulado en diferentes partes del equipo, incluyendo el ventilador, el disipador, los puertos y las rejillas de ventilación.
+
+También se comprobó que la pasta térmica se encontraba en buen estado y que los componentes internos no presentaban daños visibles.
+
+De acuerdo con la rúbrica incluida en el reporte, la práctica obtuvo una calificación final de **98 %**.
+
+## Aprendizajes obtenidos
+
+### Aprendizaje conceptual
+
+Comprendí la importancia del mantenimiento preventivo y cómo ayuda a conservar los equipos de cómputo en buenas condiciones.
+
+También aprendí que la acumulación de polvo puede afectar la ventilación y provocar problemas relacionados con la temperatura del equipo.
+
+Otro aprendizaje importante fue reconocer la función del ventilador, el disipador y la pasta térmica dentro del sistema de refrigeración de una laptop.
+
+### Aprendizaje procedimental
+
+Aprendí a realizar una inspección inicial antes de comenzar el mantenimiento, así como a comprobar el funcionamiento de los principales elementos de la laptop.
+
+También practiqué la limpieza de la pantalla, teclado, touchpad, carcasa, puertos y componentes internos.
+
+Además, aprendí a retirar la cubierta inferior para acceder al interior del equipo, limpiar el ventilador y el disipador y revisar las conexiones antes de volver a armarlo.
+
+### Aprendizaje actitudinal
+
+Esta práctica me permitió comprender la importancia de trabajar con cuidado y responsabilidad al manipular un equipo de cómputo.
+
+También reforcé el trabajo en equipo, ya que fue necesario distribuir las actividades y colaborar para completar el mantenimiento.
+
+Aprendí que es importante seguir un orden y tener paciencia, especialmente al retirar y colocar los componentes para evitar daños.
+
+## Análisis de errores y áreas de oportunidad
+
+Durante la práctica fue importante prestar atención al momento de abrir la laptop y manipular sus componentes internos, ya que son partes delicadas que pueden dañarse si no se manejan correctamente.
+
+También se debe tener cuidado al utilizar los materiales de limpieza, especialmente al trabajar cerca de las conexiones y componentes electrónicos.
+
+Una de las áreas que considero importante mejorar es documentar con fotografías cada etapa del procedimiento. Esto permitiría tener un registro más completo del estado inicial del equipo, del proceso de limpieza y del resultado final.
+
+## Propuesta de mejora
+
+Para mejorar futuras prácticas de mantenimiento considero importante:
+
+- Tomar fotografías antes, durante y después del procedimiento.
+- Organizar los tornillos y piezas que se retiren para evitar perderlos.
+- Revisar cuidadosamente las conexiones antes de cerrar el equipo.
+- Utilizar herramientas y materiales adecuados para cada tipo de limpieza.
+- Comprobar nuevamente el funcionamiento de la laptop después de terminar el mantenimiento.
+- Seguir un orden de trabajo para evitar omitir algún paso.
+
+## Reflexión personal
+
+Esta práctica fue importante porque me permitió realizar un mantenimiento directamente en una laptop y conocer mejor las partes que normalmente no se pueden observar cuando el equipo está cerrado.
+
+Considero que fue una actividad útil porque pude practicar la limpieza de los componentes y comprender por qué es necesario revisar el sistema de ventilación.
+
+También aprendí que el mantenimiento no consiste únicamente en limpiar la parte exterior, sino que es necesario revisar el interior del equipo y comprobar que todo se encuentre correctamente conectado antes de volver a utilizarlo.
+
+## Conclusión de la actividad
+
+La práctica permitió realizar satisfactoriamente el mantenimiento preventivo de una laptop MACHENIKE, desde la inspección inicial hasta la limpieza de sus componentes internos y el armado final.
+
+Se reforzaron los conocimientos sobre el cuidado de los equipos de cómputo, la función del sistema de refrigeración y la importancia de revisar las conexiones antes de finalizar el procedimiento.
+
+Además, la actividad permitió desarrollar habilidades prácticas para manipular herramientas, limpiar componentes y trabajar de manera organizada. El resultado obtenido y la calificación de la rúbrica demostraron que se cumplieron adecuadamente las actividades establecidas.
+
+---
+
+# Actividad 3. Guía de mantenimiento
+
+## Descripción de la actividad
+
+En esta actividad se elaboró una guía de mantenimiento para conocer y organizar los pasos que se deben seguir al realizar un mantenimiento preventivo a un equipo de cómputo.
+
+El propósito fue contar con una referencia que permitiera realizar el procedimiento de manera ordenada, considerando la inspección inicial, las pruebas de funcionamiento, la limpieza y la revisión final del equipo.
+
+La guía permitió identificar qué actividades deben realizarse antes, durante y después del mantenimiento, así como la importancia de utilizar correctamente las herramientas y materiales.
+
+## Evidencia
+
+![Guía de mantenimiento de equipos de cómputo](guia1.jpg)
+![Guía de mantenimiento de equipos de cómputo](guia2.jpg)
+![Guía de mantenimiento de equipos de cómputo](guia3.jpg)
+![Guía de mantenimiento de equipos de cómputo](guia4.jpg)
+![Guía de mantenimiento de equipos de cómputo](guia5.jpg)
+![Guía de mantenimiento de equipos de cómputo](guia6.jpg)
+
+
+## Aprendizajes obtenidos
+
+### Aprendizaje conceptual
+
+Comprendí que el mantenimiento preventivo es un conjunto de actividades que ayudan a conservar los equipos de cómputo en buenas condiciones y a reducir la posibilidad de que presenten fallas.
+
+También aprendí que el mantenimiento debe considerar tanto las condiciones físicas como el funcionamiento del equipo.
+
+### Aprendizaje procedimental
+
+Aprendí a organizar los pasos necesarios para realizar un mantenimiento, desde la inspección inicial hasta las pruebas finales.
+
+También comprendí que seguir una guía facilita el trabajo, ya que permite llevar un orden y evitar que se olviden actividades importantes.
+
+### Aprendizaje actitudinal
+
+Esta actividad me ayudó a desarrollar una actitud más organizada y cuidadosa al trabajar con equipos de cómputo.
+
+Comprendí que es importante seguir instrucciones, utilizar adecuadamente las herramientas y actuar con responsabilidad para evitar daños.
+
+## Análisis de errores y áreas de oportunidad
+
+Una dificultad que puede presentarse al realizar un mantenimiento es olvidar algún paso de la revisión o realizar las actividades sin seguir un orden.
+
+También es posible pasar por alto detalles importantes si no se registra el estado inicial del equipo.
+
+Por esta razón, considero que una guía debe ser clara, específica y fácil de consultar durante el procedimiento.
+
+## Propuesta de mejora
+
+Para mejorar la guía considero conveniente:
+
+- Agregar imágenes de cada procedimiento.
+- Incluir una lista de herramientas y materiales.
+- Organizar las actividades por etapas.
+- Agregar recomendaciones de seguridad.
+- Incluir una lista de comprobación para verificar que todos los pasos se hayan realizado.
+- Registrar las condiciones del equipo antes y después del mantenimiento.
+
+## Reflexión personal
+
+Esta actividad me permitió comprender que realizar un mantenimiento requiere organización y no solamente conocimientos sobre los componentes de una computadora.
+
+Contar con una guía facilita el procedimiento porque permite saber qué se debe revisar y en qué orden hacerlo. También considero que es útil para evitar errores y trabajar de manera más segura.
+
+## Conclusión de la actividad
+
+La elaboración de la guía permitió organizar los pasos necesarios para realizar un mantenimiento preventivo a un equipo de cómputo.
+
+Se comprendió la importancia de realizar una inspección inicial, preparar el área de trabajo, limpiar correctamente las partes externas e internas y comprobar el funcionamiento del equipo al finalizar.
+
+Esta actividad reforzó los conocimientos sobre mantenimiento y permitió reconocer la utilidad de contar con instrucciones claras antes de manipular un equipo.
+
+---
+
+# Actividad 4. Presentación sobre el chipset
+
+## Descripción de la actividad
+
+En esta actividad se realizó una presentación sobre el **chipset**, con el propósito de explicar qué es, cuáles son sus funciones y qué importancia tiene dentro de una computadora.
+
+Durante la exposición se explicó que el chipset es un conjunto de controladores que habilita y organiza las conexiones de entrada y salida del sistema.
+
+También se abordó su relación con el procesador, los dispositivos y los buses de la tarjeta madre.
+
+## Evidencia
+
+![Presentación sobre el chipset](chipset.png)
+![Rúbrica sobre el chipset](rubricapresen.jpeg)
+
+## Aprendizajes obtenidos
+
+### Aprendizaje conceptual
+
+Aprendí que el chipset es una parte importante de la tarjeta madre porque permite organizar y administrar diferentes conexiones del sistema.
+
+También comprendí que tiene relación con la comunicación entre el procesador y otros dispositivos, además de administrar interfaces como USB, SATA y PCI Express adicionales.
+
+Otro aspecto importante fue reconocer que las funciones del chipset pueden variar dependiendo del modelo del procesador y de la tarjeta madre.
+
+### Aprendizaje procedimental
+
+Durante la elaboración de la presentación practiqué la búsqueda, selección y organización de información técnica.
+
+También aprendí a resumir los conceptos principales para explicarlos de manera clara durante una exposición.
+
+### Aprendizaje actitudinal
+
+Esta actividad me ayudó a desarrollar mayor seguridad al explicar un tema técnico frente a otras personas.
+
+También reforcé la responsabilidad de investigar la información y comprenderla antes de presentarla, para poder explicar las ideas con mis propias palabras.
+
+## Análisis de errores y áreas de oportunidad
+
+Uno de los aspectos que puede resultar complicado al explicar el chipset es comprender la relación que tiene con otros componentes de la computadora.
+
+También es importante evitar incluir demasiado texto en las diapositivas, porque puede dificultar que las personas comprendan las ideas principales durante la exposición.
+
+## Propuesta de mejora
+
+Para mejorar futuras presentaciones considero importante:
+
+- Utilizar diagramas que muestren la relación entre CPU, chipset y dispositivos.
+- Agregar imágenes de una tarjeta madre para identificar sus componentes.
+- Evitar diapositivas con demasiado texto.
+- Utilizar ejemplos de interfaces como USB, SATA y PCI Express.
+- Practicar la exposición antes de presentarla.
+
+## Reflexión personal
+
+Esta actividad me permitió conocer mejor una parte de la tarjeta madre que no siempre se identifica fácilmente cuando se observa una computadora.
+
+Comprendí que el chipset cumple una función importante en la organización de las conexiones y que su funcionamiento depende de las características de la plataforma.
+
+También me ayudó a practicar la explicación de conceptos técnicos de una manera más sencilla, seleccionando la información más importante para que pudiera entenderse durante la exposición.
+
+## Conclusión de la actividad
+
+La presentación permitió comprender qué es el chipset y cuál es su función dentro de una computadora.
+
+Se identificó su importancia para administrar diferentes conexiones de entrada y salida, así como su relación con el procesador, los buses y los dispositivos conectados a la tarjeta madre.
+
+Además, la actividad ayudó a desarrollar habilidades de investigación, organización de información y exposición de temas técnicos.
+
+---
+
+# Conclusión de la unidad 3
+
+Durante esta unidad reforcé mis conocimientos sobre los componentes de una computadora, su compatibilidad y la importancia de realizar correctamente los procedimientos de mantenimiento.
+
+Las actividades realizadas me permitieron conocer diferentes aspectos del hardware, desde la evaluación de un ensamble hasta la revisión y limpieza de una laptop. También comprendí la utilidad de elaborar una guía para organizar los pasos de mantenimiento y la función que cumple el chipset dentro de la tarjeta madre.
+
+Considero que una de las partes más importantes de esta unidad fue la práctica de mantenimiento, porque pude aplicar los conocimientos directamente en un equipo real. Al realizar la limpieza externa e interna comprendí que es necesario trabajar con cuidado, utilizar las herramientas adecuadas y revisar los componentes antes de volver a cerrar el equipo.
+
+También aprendí que la teoría es importante, pero la práctica permite identificar situaciones que no siempre se consideran al estudiar un tema, como la acumulación de polvo, las conexiones y la revisión del sistema de refrigeración.
+
+En general, esta unidad me ayudó a desarrollar habilidades para identificar componentes, comprender sus funciones, realizar procedimientos de mantenimiento y trabajar de manera más organizada y responsable.
+
+---
+
+# Unidad 4. Procesamiento paralelo
+
+## Introducción de la unidad
+
+Durante esta unidad se estudiaron temas relacionados con el procesamiento paralelo, que consiste en utilizar diferentes recursos de procesamiento para realizar varias operaciones de manera simultánea o dividir el trabajo de una tarea.
+
+Se trabajó con la ley de Amdahl, que permite analizar cómo puede mejorar el rendimiento de un programa cuando se utilizan varios procesadores o unidades de procesamiento.
+
+También se revisaron conceptos relacionados con la taxonomía de Flynn, el supercómputo y las referencias TOP500 y Miztli-LANCAD.
+
+Las actividades permitieron comprender que el procesamiento paralelo es importante para mejorar el rendimiento de los sistemas y resolver problemas que requieren una gran cantidad de operaciones.
+
+---
+
+# Actividad 1. Exposición sobre la ley de Amdahl
+
+## Descripción de la actividad
+
+En esta actividad se realizó una presentación y exposición sobre la **ley de Amdahl**, con el propósito de explicar cómo influye la parte paralelizable de un programa en la mejora de su rendimiento cuando se utilizan varios procesadores.
+
+Durante la exposición se explicaron los conceptos principales de esta ley y la manera en que permite calcular la aceleración que puede obtenerse al ejecutar una tarea utilizando procesamiento paralelo.
+
+También se explicó que no todas las partes de un programa pueden ejecutarse al mismo tiempo, ya que algunas instrucciones necesitan realizarse de manera secuencial.
+
+
+![Presentación sobre la ley de Amdahl](ley1.png)
+![Presentación sobre la ley de Amdahl](ley2.png)
+![Presentación sobre la ley de Amdahl](ley3.png)
+![Presentación sobre la ley de Amdahl](ley4.png)
+![Presentación sobre la ley de Amdahl](ley5.png)
+
+## Aprendizajes obtenidos
+
+### Aprendizaje conceptual
+
+Aprendí que la ley de Amdahl permite analizar el rendimiento de un programa cuando una parte de sus instrucciones se ejecuta de manera paralela.
+
+Comprendí que el rendimiento no depende únicamente de la cantidad de procesadores, sino también de qué porcentaje del programa puede dividirse para ejecutarse simultáneamente.
+
+También reforcé la diferencia entre procesamiento secuencial y procesamiento paralelo.
+
+### Aprendizaje procedimental
+
+Durante la preparación de la exposición aprendí a identificar los elementos de la fórmula de Amdahl y comprender qué representa cada uno.
+
+También practiqué la explicación de la fórmula y la organización de la información para presentarla de manera clara.
+
+### Aprendizaje actitudinal
+
+Esta actividad me ayudó a desarrollar seguridad al exponer un tema relacionado con el rendimiento de los sistemas de cómputo.
+
+También comprendí la importancia de prepararme antes de una exposición y de estudiar los conceptos para poder explicarlos sin depender únicamente de las diapositivas.
+
+## Análisis de errores y áreas de oportunidad
+
+Uno de los aspectos que puede resultar complicado al estudiar la ley de Amdahl es identificar correctamente qué parte del programa se ejecuta en paralelo y cuál permanece de manera secuencial.
+
+También es importante comprender el significado de cada variable de la fórmula para evitar sustituir incorrectamente los valores al resolver un ejercicio.
+
+## Propuesta de mejora
+
+Para mejorar futuras exposiciones considero importante:
+
+- Incluir ejemplos sencillos antes de explicar ejercicios más complejos.
+- Explicar cada variable de la fórmula.
+- Utilizar diagramas para representar el trabajo secuencial y paralelo.
+- Practicar los cálculos antes de exponer.
+- Relacionar la ley de Amdahl con situaciones reales de procesamiento.
+
+## Reflexión personal
+
+Esta exposición me permitió comprender que utilizar varios procesadores no garantiza que cualquier programa se ejecute mucho más rápido.
+
+Lo que más me llamó la atención fue entender que la parte secuencial de un programa limita la aceleración total, aunque se aumente la cantidad de procesadores.
+
+Considero que es un tema importante porque permite entender mejor por qué el procesamiento paralelo tiene ventajas, pero también ciertas limitaciones.
+
+## Conclusión de la actividad
+
+La exposición permitió comprender el propósito de la ley de Amdahl y su utilidad para analizar el rendimiento de un programa cuando se utilizan varios procesadores.
+
+Se identificó la importancia de la parte paralelizable y de la parte secuencial, así como la relación que existe entre ambas para determinar la aceleración obtenida.
+
+Además, la actividad permitió practicar la explicación de fórmulas y conceptos relacionados con el procesamiento paralelo.
+
+---
+
+# Actividad 2. Ejercicios de la ley de Amdahl
+
+## Descripción de la actividad
+
+En esta actividad se resolvieron dos ejercicios relacionados con la ley de Amdahl, con el objetivo de aplicar la fórmula estudiada y comprender cómo cambia el rendimiento de un programa cuando se modifica la cantidad de procesadores o la proporción de trabajo que puede ejecutarse en paralelo.
+
+A través de los ejercicios se practicó la identificación de los datos, la sustitución de valores en la fórmula y la interpretación de los resultados.
+
+## Evidencias
+
+### Ejercicios
+
+![Ejercicios de la ley de Amdahl](leyejer.png)
+
+
+## Aprendizajes obtenidos
+
+### Aprendizaje conceptual
+
+Comprendí mejor cómo se utiliza la ley de Amdahl para calcular la aceleración de un programa.
+
+También reforcé la idea de que la proporción secuencial influye directamente en el rendimiento final, debido a que esa parte no puede dividirse para ejecutarse simultáneamente.
+
+### Aprendizaje procedimental
+
+Aprendí a identificar los datos de un problema y sustituirlos correctamente en la fórmula.
+
+También practiqué la realización de operaciones matemáticas y la interpretación de los resultados para comprender qué tan grande puede ser la mejora de rendimiento.
+
+### Aprendizaje actitudinal
+
+Esta actividad me ayudó a desarrollar paciencia y atención al resolver ejercicios matemáticos.
+
+Comprendí que es importante revisar los datos y realizar las operaciones paso a paso, ya que un error al sustituir un valor puede modificar el resultado final.
+
+## Análisis de errores y áreas de oportunidad
+
+Al resolver ejercicios de la ley de Amdahl se debe tener cuidado al convertir los porcentajes a valores decimales y al identificar la proporción paralelizable.
+
+Otro aspecto importante es no confundir la cantidad de procesadores con el porcentaje de trabajo que puede ejecutarse en paralelo.
+
+## Propuesta de mejora
+
+Para mejorar la resolución de este tipo de ejercicios considero importante:
+
+- Identificar y escribir todos los datos antes de comenzar.
+- Convertir correctamente los porcentajes a decimales.
+- Sustituir los valores en la fórmula de manera ordenada.
+- Revisar las operaciones matemáticas.
+- Escribir una interpretación del resultado y no solamente el valor numérico.
+
+## Reflexión personal
+
+Esta actividad me ayudó a pasar de la explicación teórica de la ley de Amdahl a su aplicación mediante ejercicios.
+
+Al realizar los cálculos pude comprender mejor la relación entre el porcentaje de trabajo paralelo, la cantidad de procesadores y la aceleración que se puede conseguir.
+
+También me permitió reconocer que es importante interpretar los resultados para entender qué significan dentro del funcionamiento de un sistema.
+
+## Conclusión de la actividad
+
+Los ejercicios permitieron aplicar la fórmula de la ley de Amdahl y reforzar los conocimientos sobre el procesamiento paralelo.
+
+Se practicó la identificación de datos, la sustitución de valores y la interpretación de los resultados. Además, se comprendió que la parte secuencial de un programa representa una limitación para mejorar su rendimiento, aunque se utilicen más procesadores.
+
+---
+
+# Actividad 3. Mapa conceptual de procesamiento paralelo
+
+## Descripción de la actividad
+
+En esta actividad se elaboró de manera individual y a mano un mapa conceptual correspondiente a la unidad 4, enfocado en el procesamiento paralelo.
+
+La indicación fue integrar en un solo mapa los conceptos relacionados con la **taxonomía de Flynn**, el **supercómputo TOP500** y **Miztli-LANCAD**.
+
+El objetivo fue relacionar los conceptos de la unidad mediante conexiones que permitieran comprender cómo se organiza el procesamiento paralelo, cómo se clasifican las arquitecturas y cuál es la importancia de los sistemas de supercómputo.
+
+También se solicitó cuidar la ortografía, presentar un mapa creativo e incluir el nombre completo.
+
+
+## Evidencia
+
+![Mapa conceptual de procesamiento paralelo](evidencias/unidad4/actividad3-mapa-conceptual.png)
+
+## Aprendizajes obtenidos
+
+### Aprendizaje conceptual
+
+Comprendí que el procesamiento paralelo permite distribuir el trabajo entre diferentes recursos de procesamiento para realizar operaciones de manera simultánea.
+
+También aprendí que la taxonomía de Flynn permite clasificar las arquitecturas de acuerdo con sus flujos de instrucciones y datos.
+
+Además, reconocí la importancia del supercómputo y de las clasificaciones como TOP500 para comparar el rendimiento de las supercomputadoras.
+
+Por último, comprendí que sistemas como Miztli-LANCAD representan aplicaciones de la infraestructura de cómputo de alto rendimiento en actividades de investigación y procesamiento de grandes cantidades de información.
+
+### Aprendizaje procedimental
+
+Aprendí a seleccionar los conceptos más importantes de un tema y organizarlos en un mapa conceptual.
+
+También practiqué la relación entre diferentes ideas mediante palabras de enlace, procurando que los conceptos no quedaran aislados y que todos formaran parte de un mismo tema.
+
+### Aprendizaje actitudinal
+
+Esta actividad me permitió desarrollar mayor organización y creatividad al elaborar un mapa a mano.
+
+También reforcé la importancia de realizar un trabajo individual con atención a los detalles, cuidando la presentación, la ortografía y la relación entre los conceptos.
+
+## Análisis de errores y áreas de oportunidad
+
+Uno de los principales retos al realizar el mapa fue organizar todos los conceptos en un solo espacio sin que quedaran demasiado separados o desordenados.
+
+También fue importante cuidar que las conexiones tuvieran sentido y que los conceptos relacionados con Flynn, TOP500 y Miztli-LANCAD estuvieran vinculados con el procesamiento paralelo.
+
+## Propuesta de mejora
+
+Para mejorar este tipo de actividades considero importante:
+
+- Organizar primero los conceptos antes de comenzar a dibujar.
+- Identificar cuál es el tema principal y cuáles son sus divisiones.
+- Utilizar palabras de enlace para explicar las relaciones.
+- Distribuir los conceptos para aprovechar el espacio.
+- Cuidar la ortografía y la presentación.
+- Revisar que todos los conceptos solicitados estén conectados.
+
+## Reflexión personal
+
+Esta actividad me ayudó a organizar los temas de la unidad y a comprender que el procesamiento paralelo se relaciona con diferentes tipos de arquitecturas y sistemas de alto rendimiento.
+
+Al elaborar el mapa conceptual pude observar cómo se conectan la clasificación de Flynn, las supercomputadoras y los sistemas de cómputo de alto rendimiento.
+
+Considero que realizarlo a mano también fue útil porque tuve que seleccionar la información más importante y pensar en la manera de relacionar los conceptos para que el mapa tuviera sentido.
+
+## Conclusión de la actividad
+
+La elaboración del mapa conceptual permitió integrar los conocimientos relacionados con el procesamiento paralelo, la taxonomía de Flynn, TOP500 y Miztli-LANCAD.
+
+Se comprendió que existen diferentes formas de organizar las instrucciones y los datos dentro de una arquitectura, así como sistemas especializados que permiten alcanzar un alto rendimiento de procesamiento.
+
+Además, la actividad ayudó a desarrollar habilidades para sintetizar información y representar visualmente la relación entre diferentes conceptos.
+
+---
+
+# Conclusión de la unidad 4
+
+Durante esta unidad comprendí mejor la importancia del procesamiento paralelo y la manera en que permite mejorar el rendimiento de los sistemas de cómputo.
+
+A través de la exposición y los ejercicios de la ley de Amdahl aprendí que la aceleración de un programa depende de la cantidad de trabajo que puede ejecutarse en paralelo y de la parte que debe permanecer secuencial. Esto me permitió entender que aumentar la cantidad de procesadores no siempre significa obtener una mejora proporcional en el rendimiento.
+
+También, mediante el mapa conceptual, reforcé los conocimientos sobre la taxonomía de Flynn y sus cuatro clasificaciones: SISD, SIMD, MISD y MIMD. Además, conocí la importancia de TOP500 y de los sistemas de supercómputo relacionados con Miztli-LANCAD.
+
+Considero que esta unidad fue importante porque permitió comprender que el procesamiento paralelo no solamente es un concepto teórico, sino que tiene aplicaciones en sistemas de alto rendimiento que se utilizan para resolver problemas que requieren una gran capacidad de procesamiento.
+
+En general, las actividades me ayudaron a desarrollar habilidades para explicar conceptos técnicos, resolver ejercicios matemáticos y organizar información mediante representaciones visuales. También comprendí que el procesamiento paralelo tiene ventajas importantes, pero que su rendimiento depende de cómo se distribuye y organiza el trabajo.
+
+---
+
+# Reflexión final
+
+Al realizar las actividades de las unidades 3 y 4 pude reforzar diferentes conocimientos relacionados con la arquitectura de computadoras, tanto en la parte física de los equipos como en la manera en que procesan la información.
+
+En la unidad 3 aprendí más sobre los componentes de una computadora, la importancia de su compatibilidad y los procedimientos necesarios para realizar un mantenimiento preventivo. La práctica de mantenimiento fue especialmente útil porque me permitió trabajar directamente con una laptop, revisar sus componentes y realizar la limpieza de diferentes partes del equipo.
+
+En la unidad 4 comprendí mejor cómo funciona el procesamiento paralelo y qué factores influyen en el rendimiento de una computadora. La ley de Amdahl me permitió reconocer que existen límites en la aceleración de un programa, mientras que la taxonomía de Flynn y los temas de supercómputo me ayudaron a conocer diferentes formas de organizar y utilizar los recursos de procesamiento.
+
+Considero que ambas unidades fueron importantes para mi aprendizaje porque combinaron actividades de investigación, exposición, evaluación y práctica. También me permitieron identificar que para comprender la arquitectura de una computadora no basta con memorizar los nombres de sus componentes o conceptos, sino que es necesario conocer sus funciones y la manera en que se relacionan.
+
+Finalmente, estas actividades me ayudaron a desarrollar mayor responsabilidad, organización y confianza al realizar trabajos técnicos. Reconozco que todavía existen temas en los que puedo mejorar, pero considero que los conocimientos y habilidades adquiridos durante estas unidades serán útiles para continuar aprendiendo sobre el funcionamiento y el rendimiento de los sistemas de cómputo.
+
 
 
