@@ -1877,6 +1877,7 @@ También se solicitó cuidar la ortografía, presentar un mapa creativo e inclui
 ## Evidencia
 
 ![Mapa conceptual de procesamiento paralelo](mapa.jpeg)
+![Mapa conceptual de procesamiento paralelo](rubrimapa.jpeg)
 
 ## Aprendizajes obtenidos
 
